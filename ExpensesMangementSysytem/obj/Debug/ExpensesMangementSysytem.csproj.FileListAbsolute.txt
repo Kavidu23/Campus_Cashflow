@@ -1,0 +1,94 @@
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\Database1.mdf
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\Database1_log.ldf
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.exe.config
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.exe
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.pdb
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Buffers.dll
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Memory.dll
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Buffers.xml
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Memory.xml
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.AssemblyReference.cache
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Expenses.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Income.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Home.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.login.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.register.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Properties.Resources.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.GenerateResource.cache
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.CoreCompileInputs.cache
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\Expenses.A549A43A.Up2Date
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.exe
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.pdb
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Remainder.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.ChartForm.resources
+C:\Users\kavin\source\repos\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.warning.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\Database1.mdf
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\Database1_log.ldf
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.exe.config
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.exe
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.pdb
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Buffers.dll
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Memory.dll
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Buffers.xml
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Memory.xml
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.AssemblyReference.cache
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.ChartForm.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.warning.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Remainder.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Expenses.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Income.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Home.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.login.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.register.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Properties.Resources.resources
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.GenerateResource.cache
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.CoreCompileInputs.cache
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\Expenses.A549A43A.Up2Date
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.exe
+C:\Users\kavin\Desktop\ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.pdb
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\Database1.mdf
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\Database1_log.ldf
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.exe.config
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.exe.manifest
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.application
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.exe
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\ExpensesMangementSysytem.pdb
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\BCrypt.Net-Next.dll
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Buffers.dll
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Memory.dll
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\BCrypt.Net-Next.xml
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Buffers.xml
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Memory.xml
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.AssemblyReference.cache
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.ChartForm.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.warning.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Remainder.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Expenses.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Income.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Home.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.login.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.register.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.Properties.Resources.resources
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.GenerateResource.cache
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.csproj.CoreCompileInputs.cache
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.exe.manifest
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.application
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\Expenses.A549A43A.Up2Date
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.exe
+C:\Users\kavin\source\repos\Uni ExpensesMangementSysytem\ExpensesMangementSysytem\obj\Debug\ExpensesMangementSysytem.pdb

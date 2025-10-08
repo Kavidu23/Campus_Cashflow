@@ -1,0 +1,303 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|c:\\users\\kavin\\source\\repos\\uni expensesmangementsysytem\\expensesmangementsysytem\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\remainder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:remainder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\remainder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:remainder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:expenses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:income.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\chartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:chartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\chartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:chartform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\chartform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:chartform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\chartform.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:chartform.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B7A2D613-5A45-43B2-88B4-D57B08410165}|ExpensesMangementSysytem.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_KAVIN_SOURCE_REPOS_EXPENSESMANGEMENTSYSYTEM_DATABASE1.MDF/True/SqlTable/dbo.register.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "login.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\login.cs",
+              "RelativeDocumentMoniker": "login.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\login.cs",
+              "RelativeToolTip": "login.cs",
+              "ViewState": "AQIAAHcAAAAAAAAAAAAAADMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T06:46:54.91Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Expenses.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Expenses.cs",
+              "RelativeDocumentMoniker": "Expenses.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Expenses.cs",
+              "RelativeToolTip": "Expenses.cs",
+              "ViewState": "AQIAAJQBAAAAAAAAAAAAABsAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T16:44:54.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Income.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Income.cs",
+              "RelativeDocumentMoniker": "Income.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Income.cs",
+              "RelativeToolTip": "Income.cs",
+              "ViewState": "AQIAAKEAAAAAAAAAAAAAALAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T12:38:39.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Remainder.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Remainder.cs",
+              "RelativeDocumentMoniker": "Remainder.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Remainder.cs",
+              "RelativeToolTip": "Remainder.cs",
+              "ViewState": "AQIAAFkBAAAAAAAAAAAAAIMAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T16:45:09.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Remainder.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Remainder.cs",
+              "RelativeDocumentMoniker": "Remainder.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Remainder.cs [Design]",
+              "RelativeToolTip": "Remainder.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T16:45:07.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "register.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\register.cs",
+              "RelativeDocumentMoniker": "register.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\register.cs [Design]",
+              "RelativeToolTip": "register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T07:44:50.915Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "register.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\register.cs",
+              "RelativeDocumentMoniker": "register.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\register.cs",
+              "RelativeToolTip": "register.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T08:04:44.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Expenses.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Expenses.cs",
+              "RelativeDocumentMoniker": "Expenses.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Expenses.cs [Design]",
+              "RelativeToolTip": "Expenses.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T12:59:54.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Income.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Income.cs",
+              "RelativeDocumentMoniker": "Income.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Income.cs [Design]",
+              "RelativeToolTip": "Income.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T12:38:37.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Home.cs",
+              "RelativeToolTip": "Home.cs",
+              "ViewState": "AQIAAFcAAAAAAAAAAAA/wGUAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-16T06:07:56.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\ExpensesMangementSysytem\\Home.cs [Design]",
+              "RelativeToolTip": "..\\..\\ExpensesMangementSysytem\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-14T06:29:57.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChartForm.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\ChartForm.cs",
+              "RelativeDocumentMoniker": "ChartForm.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\ChartForm.cs",
+              "RelativeToolTip": "ChartForm.cs",
+              "ViewState": "AQIAAKMAAAAAAAAAAAAIwLIAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T16:26:23.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T07:07:43.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChartForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\ChartForm.cs",
+              "RelativeDocumentMoniker": "ChartForm.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\ExpensesMangementSysytem\\ChartForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\ExpensesMangementSysytem\\ChartForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T16:26:15.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ChartForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\ChartForm.Designer.cs",
+              "RelativeDocumentMoniker": "ChartForm.Designer.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\ChartForm.Designer.cs",
+              "RelativeToolTip": "ChartForm.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-20T17:33:31.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChartForm.resx",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\ChartForm.resx",
+              "RelativeDocumentMoniker": "ChartForm.resx",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\ChartForm.resx",
+              "RelativeToolTip": "ChartForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-07-20T17:14:36.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "dbo.register [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/C__USERS_KAVIN_SOURCE_REPOS_EXPENSESMANGEMENTSYSYTEM_DATABASE1.MDF/True/SqlTable/dbo.register.sql",
+              "ToolTip": "dbo.register [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-07-13T09:44:19.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kavin\\source\\repos\\Uni ExpensesMangementSysytem\\ExpensesMangementSysytem\\login.cs",
+              "RelativeDocumentMoniker": "login.cs",
+              "ToolTip": "C:\\Users\\kavin\\source\\repos\\ExpensesMangementSysytem\\login.cs [Design]",
+              "RelativeToolTip": "..\\..\\ExpensesMangementSysytem\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T07:17:26.145Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
